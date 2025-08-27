@@ -1,0 +1,8 @@
+# .gitignore
+
+# Ignorar o arquivo de variáveis de ambiente
+.env
+
+# Ignorar pastas de ambiente virtual do Python
+venv/
+__pycache__/
